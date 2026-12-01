@@ -18,8 +18,6 @@ Hi! I'm Xiao Yu. I am a first-year Ph.D. student at UNC-Chapel Hill, advised by 
 
 Before that, I was a Master's student at the School of Cyberspace Security, [University of Science and Technology of China](https://www.ustc.edu.cn/). I was fortunate to be advised by [Prof. Weiming Zhang](https://scholar.google.com/citations?hl=zh-CN&user=eTCfl6cAAAAJ) and [Assistant Prof. Kejiang Chen](http://home.ustc.edu.cn/~chenkj/).
 
-I have had the privilege of working under the guidance of [Prof. Neil Gong](https://people.duke.edu/~zg70/) at Duke University on AI security. I also had the fortune of being advised by [Prof. Yue Zhang](https://frcchang.github.io/) during my internship at the WestlakeNLP Lab, where I worked with [Guangsheng Bao](https://scholar.google.com/citations?user=cxPJx2kAAAAJ&hl=en) on detecting AI-generated texts in the era of Large Reasoning Models.
-
 Feel free to reach out for collaborations or any questions. Always happy to connect!
 
 <h2 style="margin-top: -2em; border-bottom: none;"></h2>
