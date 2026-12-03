@@ -54,7 +54,7 @@ Feel free to reach out for collaborations or any questions. Always happy to conn
     </li>
     <h2 style="margin-top: 0.004em; border-bottom: none;"></h2>  
     <li>
-        <b><a href='https://aclanthology.org/2025.findings-acl.754.pdf'><font color="#0b5394">[ACL'25]</font></a></b>
+        <b><a href='https://aclanthology.org/2025.findings-acl.754.pdf'><font color="#0b5394">[ACL'25 Findings]</font></a></b>
         <b>EvoBench: Towards Real-world LLM-Generated Text Detection Benchmarking for Evolving
       Large Language Models</b>
         <br /> <strong><u>Xiao Yu*</u></strong>, Yi Yu*, Dongrui Liu, Kejiang Chen, Weiming Zhang, Nenghai Yu, Jing Shao
