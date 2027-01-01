@@ -95,9 +95,11 @@ Feel free to reach out for collaborations or any questions. Always happy to conn
 
 <div id="honors"></div>
 
-<div style="display: flex; justify-content: center; gap: 4%; margin-top: 2em;">
+**My Lovely Cat Child**
+---
+
+<div style="display: flex; justify-content: center; gap: 4%; margin-top: 1em;">
   <img src="/images/cat/cat-1.webp" alt="Gray tortoiseshell cat walking toward the camera" loading="lazy" style="width: 28%; height: auto;">
   <img src="/images/cat/cat-2.webp" alt="Gray tortoiseshell cat looking to the side" loading="lazy" style="width: 28%; height: auto;">
   <img src="/images/cat/cat-3.webp" alt="Gray tortoiseshell cat looking up at the camera" loading="lazy" style="width: 28%; height: auto;">
 </div>
-<p style="text-align: center; margin-top: 0.5em;"><em>My lovely cat child</em></p>
