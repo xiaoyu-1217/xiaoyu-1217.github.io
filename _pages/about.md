@@ -95,17 +95,16 @@ Feel free to reach out for collaborations or any questions. Always happy to conn
 
 <div id="honors"></div>
 
-**My Lovely Cat Child** <span class="pet-hint" tabindex="0">(试试摸摸它)</span>
+**My Lovely Cat Child**
 ---
 
 <style>
-.pet-hint { font-size: 0.7em; font-weight: normal; opacity: 0.7; cursor: pointer; outline: none; }
 .cat-row { display: flex; justify-content: flex-start; gap: 4%; margin: 1em 0 0 -23px; }
 .cat-pet { position: relative; width: 160px; max-width: 42%; cursor: pointer; outline: none; -webkit-tap-highlight-color: transparent; }
 .cat-pet img { display: block; width: 100%; height: auto; transform-origin: 50% 100%; }
 .cat-hand { position: absolute; font-size: 42px; line-height: 1; opacity: 0; pointer-events: none; transform: translate(-50%, -75%); transition: opacity 0.2s; }
-.cat-pet:hover .cat-hand, .cat-pet:focus .cat-hand, h2:has(.pet-hint:hover) ~ .cat-row .cat-hand, h2:has(.pet-hint:focus) ~ .cat-row .cat-hand { opacity: 1; animation: pet-hand 0.9s ease-in-out infinite; }
-.cat-pet:hover img, .cat-pet:focus img, h2:has(.pet-hint:hover) ~ .cat-row img, h2:has(.pet-hint:focus) ~ .cat-row img { animation: pet-cat 0.9s ease-in-out infinite; }
+.cat-pet:hover .cat-hand, .cat-pet:focus .cat-hand { opacity: 1; animation: pet-hand 0.9s ease-in-out infinite; }
+.cat-pet:hover img, .cat-pet:focus img { animation: pet-cat 0.9s ease-in-out infinite; }
 @keyframes pet-hand { 0%, 100% { transform: translate(-75%, -80%) rotate(-10deg); } 50% { transform: translate(-25%, -65%) rotate(8deg); } }
 @keyframes pet-cat { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.97); } }
 @media (prefers-reduced-motion: reduce) { .cat-row .cat-hand, .cat-row img { animation: none !important; } }
