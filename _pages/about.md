@@ -99,7 +99,6 @@ Feel free to reach out for collaborations or any questions. Always happy to conn
 ---
 
 <div style="display: flex; justify-content: center; gap: 4%; margin-top: 1em;">
-  <img src="/images/cat/cat-1.webp" alt="Gray tortoiseshell cat walking toward the camera" loading="lazy" style="width: 28%; height: auto;">
-  <img src="/images/cat/cat-2.webp" alt="Gray tortoiseshell cat looking to the side" loading="lazy" style="width: 28%; height: auto;">
-  <img src="/images/cat/cat-3.webp" alt="Gray tortoiseshell cat looking up at the camera" loading="lazy" style="width: 28%; height: auto;">
+  <img src="/images/cat/cat-1.webp" alt="Gray tortoiseshell cat walking toward the camera" loading="lazy" style="width: 160px; max-width: 42%; height: auto;">
+  <img src="/images/cat/cat-2.webp" alt="Gray tortoiseshell cat looking to the side" loading="lazy" style="width: 160px; max-width: 42%; height: auto;">
 </div>
