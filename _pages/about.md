@@ -100,3 +100,4 @@ Feel free to reach out for collaborations or any questions. Always happy to conn
   <img src="/images/cat/cat-2.webp" alt="Gray tortoiseshell cat looking to the side" loading="lazy" style="width: 28%; height: auto;">
   <img src="/images/cat/cat-3.webp" alt="Gray tortoiseshell cat looking up at the camera" loading="lazy" style="width: 28%; height: auto;">
 </div>
+<p style="text-align: center; margin-top: 0.5em;"><em>My lovely cat child</em></p>
